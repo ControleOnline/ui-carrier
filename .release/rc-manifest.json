@@ -1,20 +1,18 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "rc": 1,
-  "branch": "rc/1.0.30-rc.1",
-  "baseMaster": "b2e738fd4b2e3c5eae36617f4352dcd372fce349",
-  "baseTag": "v1.0.29",
+  "branch": "rc/1.0.31-rc.1",
+  "baseMaster": "11e62d33e08b28414247c64fe45148eb4378ad70",
+  "baseTag": "v1.0.30",
   "tasks": [
-    1761
+    14
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/ui-carrier",
   "frozen": true,
   "repositories": {
-    "ControleOnline/ui-carrier": "59b1a12c5e647442c639bcef098928fa77dc1123"
+    "ControleOnline/ui-carrier": "7b09e804ee2db51c9e25092ad91cfa439781c770"
   },
   "sources": {
-    "versão de produção v1.0.29": "ab475658a93a1287dec60e47ee67e94cc5ef89a2",
-    "staging": "b1aec4fe0189ae9628ae75e8c4e8fa61141385fb",
-    "dev": "ab475658a93a1287dec60e47ee67e94cc5ef89a2"
+    "task-14": "e013e7caa0796e64b241f55a58861affd595cc0d"
   }
 }
