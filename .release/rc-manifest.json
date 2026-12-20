@@ -1,0 +1,18 @@
+{
+  "version": "1.0.31",
+  "rc": 1,
+  "branch": "rc/1.0.31-rc.1",
+  "baseMaster": "11e62d33e08b28414247c64fe45148eb4378ad70",
+  "baseTag": "v1.0.30",
+  "tasks": [
+    14
+  ],
+  "taskRepository": "ControleOnline/ui-carrier",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-carrier": "7b09e804ee2db51c9e25092ad91cfa439781c770"
+  },
+  "sources": {
+    "task-14": "e013e7caa0796e64b241f55a58861affd595cc0d"
+  }
+}
